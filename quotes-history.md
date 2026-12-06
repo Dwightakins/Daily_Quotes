@@ -265,3 +265,4 @@ This file stores the quotes chosen by the GitHub automation.
 - 2026-12-03 08:45:05 UTC: "The greatest value of a picture is when it forces us to notice what we never expected to see." - John Tukey
 - 2026-12-04 15:42:26 UTC: "Start where you are. Use what you have. Do what you can." - Arthur Ashe
 - 2026-12-05 16:08:39 UTC: "From morning till night, we should never rely on a single thing." - Huang Po
+- 2026-12-06 16:10:53 UTC: "A leader leads by example, not by force." - Sun Tzu
