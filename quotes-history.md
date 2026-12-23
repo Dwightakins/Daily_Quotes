@@ -282,3 +282,4 @@ This file stores the quotes chosen by the GitHub automation.
 - 2026-12-20 13:05:04 UTC: "Health is the greatest of all possessions." - Jonathan Swift
 - 2026-12-21 16:41:20 UTC: "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop." - Mother Teresa
 - 2026-12-22 14:50:03 UTC: "Start where you are. Use what you have. Do what you can." - Arthur Ashe
+- 2026-12-23 14:40:53 UTC: "You are not only responsible for what you say, but also for what you do not say." - Martin Luther
